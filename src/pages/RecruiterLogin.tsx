@@ -55,7 +55,7 @@ const RecruiterLogin = () => {
               Sign In
             </Button>
           </form>
-          <p className="text-xs text-muted-foreground text-center mt-6">Demo mode — any credentials will work</p>
+          <p className="text-xs text-muted-foreground text-center mt-6">Use a made-up email and password. No account is created or submitted. Avoid real credentials.</p>
         </div>
       </motion.div>
     </div>

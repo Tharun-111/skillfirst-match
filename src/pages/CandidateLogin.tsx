@@ -75,7 +75,7 @@ const CandidateLogin = () => {
           </form>
 
           <p className="text-xs text-muted-foreground text-center mt-6">
-            Demo mode — any credentials will work
+            Use a made-up email and password. No account is created or submitted. Avoid real credentials.
           </p>
         </div>
       </motion.div>

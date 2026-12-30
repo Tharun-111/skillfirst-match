@@ -2,7 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 import { AppProvider } from "@/context/AppContext";
 import Navbar from "@/components/Navbar";
 import Landing from "./pages/Landing";
@@ -24,8 +24,9 @@ const App = () => (
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter>
+        <HashRouter>
           <Navbar />
+          <div className="fixed bottom-3 right-3 z-50 rounded-lg border bg-card p-3 text-sm shadow-lg">Fictional portfolio demo · No real hiring or secure login</div>
           <Routes>
             <Route path="/" element={<Landing />} />
             <Route path="/candidate/login" element={<CandidateLogin />} />
@@ -38,7 +39,7 @@ const App = () => (
             <Route path="/employer/badge" element={<EmployerBadge />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
-        </BrowserRouter>
+        </HashRouter>
       </TooltipProvider>
     </AppProvider>
   </QueryClientProvider>
