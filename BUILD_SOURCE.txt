@@ -1,0 +1,1 @@
+Static local build of tested portfolio-demo source 0baf791bfde601e9085a032698d0b30ae8af9e85. Hosting verification separate.
